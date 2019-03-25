@@ -1,1 +1,1 @@
-WIP
+[[https://raw.githubusercontent.com/linjeforeningen-delta/smartkontor/master/docs/kontorarkitektur.png|alt=kontorarkitektur]]
